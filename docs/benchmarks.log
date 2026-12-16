@@ -1,0 +1,20 @@
+
+Benchmarks complete for yolo11n.pt on coco8.yaml at imgsz=640 (434.84s)
+Benchmarks legend:  - ✅ Success  - ❎ Export passed but validation failed  - ❌️ Export failed
+                   Format Status❔  Size (MB) metrics/mAP50-95(B) Inference time (ms/im)    FPS
+0                 PyTorch       ✅        5.4                0.61                 191.26   5.23
+1             TorchScript       ✅       10.5              0.6082                 303.84   3.29
+2                    ONNX       ✅       10.2              0.6082                 121.98    8.2
+3                OpenVINO       ✅       10.4              0.6082                  77.86  12.84
+4                TensorRT       ❌        0.0                   -                      -      -
+5                  CoreML       ❌        0.0                   -                      -      -
+6   TensorFlow SavedModel       ❌        0.0                   -                      -      -
+7     TensorFlow GraphDef       ❌        0.0                   -                      -      -
+8         TensorFlow Lite       ❌        0.0                   -                      -      -
+9     TensorFlow Edge TPU       ❌        0.0                   -                      -      -
+10          TensorFlow.js       ❌        0.0                   -                      -      -
+11           PaddlePaddle       ❌        0.0                   -                      -      -
+12                    MNN       ✅       10.1              0.6082                  124.5   8.03
+13                   NCNN       ✅       10.1              0.6082                 178.97   5.59
+14                    IMX       ❌        0.0                   -                      -      -
+15                   RKNN       ❌        0.0                   -                      -      -

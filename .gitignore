@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.gradio/
+/results/
+/runs/
+*.pt
+*.onnx
+*.mnn
+*.torchscript
+*_ncnn_model/
+*_openvino_model/
+*.mp4
+.DS_Store
